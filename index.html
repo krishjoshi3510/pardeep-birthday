@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Pardeep ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <button id="musicBtn" onclick="toggleMusic()">
+    🔊 Music On
+</button>
+
+
+<main>
+
+    <audio id="birthdayMusic" loop>
+    <source src="music/monika.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- PAGE 1: INTRO -->
+
+    <section class="page active" id="page1">
+
+        <div class="hero-photo">
+            <img src="images/pardeep.jpg" alt="Pardeep">
+        </div>
+
+        <h1>HAPPY BIRTHDAY</h1>
+        <h2>My Boy 💙</h2>
+
+        <div class="cat">🐱🎉</div>
+
+        <p>A special surprise made with love!</p>
+
+        <button onclick="startSurprise()">
+    Start Surprise ❤️
+      </button>
+
+    </section>
+
+
+    <!-- PAGE 2: CAKE -->
+
+    <section class="page" id="page2">
+
+        <h1>Blow Out the Candles!</h1>
+
+        <div class="cake" onclick="blowCandles()">
+
+            <div class="candles">
+                <span class="candle">🕯️</span>
+                <span class="candle">🕯️</span>
+                <span class="candle">🕯️</span>
+                <span class="candle">🕯️</span>
+                <span class="candle">🕯️</span>
+            </div>
+
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+
+        </div>
+
+        <p id="cakeText">Click on the Cake 🎂</p>
+
+    </section>
+
+
+    <!-- PAGE 3: CELEBRATION -->
+
+    <section class="page" id="page3">
+
+        <div class="big-cake">🎂</div>
+
+        <h1>Yay! Happy Birthdayyyy!</h1>
+
+        <div class="celebration">🎉 🎊 🎉</div>
+
+        <p>May all your dreams come true!</p>
+
+        <button onclick="nextPage(4)">
+            Continue 💙
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 4: ACCEPT GIFTS -->
+
+    <section class="page" id="page4">
+
+        <div class="cat">🐱🎁</div>
+
+        <h1>Accept Your Gifts?</h1>
+
+        <button onclick="nextPage(5)">YES 💙</button>
+
+        <button onclick="nextPage(4.5)">NO</button>
+
+    </section>
+
+
+    <!-- PAGE 4.5: TRY AGAIN -->
+
+    <section class="page" id="page4_5">
+
+        <div class="cat">🥺🐱</div>
+
+        <h1>Please Try Again!</h1>
+
+        <button onclick="nextPage(4)">Okay 💙</button>
+
+    </section>
+
+
+    <!-- PAGE 5: CHOOSE GIFTS -->
+
+    <section class="page" id="page5">
+
+        <h1>Choose Your Gift 🎁</h1>
+
+        <div class="gift-container">
+
+            <div class="gift" onclick="openGift(1)">
+                <span>💌</span>
+                <p>Gift 1</p>
+            </div>
+
+            <div class="gift" onclick="openGift(2)">
+                <span>💐</span>
+                <p>Gift 2</p>
+            </div>
+
+            <div class="gift" onclick="openGift(3)">
+                <span>🎁</span>
+                <p>Gift 3</p>
+            </div>
+
+        </div>
+
+        <button onclick="nextPage(4)">
+            Back
+        </button>
+
+    </section>
+
+
+    <!-- GIFT 1: LOVE LETTER -->
+
+    <section class="page" id="page6">
+
+        <div class="letter">
+
+            <h1>Dear Pardeep ❤️</h1>
+
+            <p>
+                Happy birthday!..💕
+​Having you around just makes my days better. You say funny things sometimes, tease me for no reason, and sometimes go quiet for a while, but I still miss  the way you are—a little silly, super familiar, and always you.
+​kuchu puchu✨💋
+            </p>
+
+            <h2>Forever Yours,</h2>
+
+            <h1 class="monika">Monika ❤️</h1>
+
+        </div>
+
+        <div class="gift-navigation">
+
+            <button onclick="nextPage(5)">⬅ Back to Gifts</button>
+
+            <button onclick="openGift(2)">Next Gift ➡</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- GIFT 2: FLOWERS -->
+
+    <section class="page" id="page7">
+
+        <h1>Some Flowers For You 💐</h1>
+
+        <div class="flowers">🌹 🌷 💐 🌸</div>
+
+        <p>
+            Just like these flowers, may your life
+            always bloom with happiness.
+        </p>
+
+        <div class="gift-navigation">
+
+            <button onclick="nextPage(5)">⬅ Back to Gifts</button>
+
+            <button onclick="openGift(3)">Next Gift ➡</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- GIFT 3: MEMORIES -->
+
+    <section class="page" id="page8">
+
+        <h1>Our Beautiful Memories 📸</h1>
+
+        <div class="gallery">
+
+             <img src="images/photo1.jpg" alt="Memory 1">
+
+              <img src="images/photo2.jpg" alt="Memory 2">
+
+               <img src="images/photo3.jpg" alt="Memory 3">
+
+                <img src="images/photo4.jpg" alt="Memory 4">
+                 
+                 <img src="images/photo5.jpg" alt="Memory 5">
+                  
+                  <img src="images/photo6.jpg" alt="Memory 6">
+
+                   <img src="images/photo7.jpg" alt="Memory 7">
+
+                    <img src="images/photo8.jpg" alt="Memory 8">
+
+                     <img src="images/photo9.jpg" alt="Memory 9">
+
+                      <img src="images/photo10.jpg" alt="Memory 10">
+
+
+        </div>
+
+        <p>Every picture tells a beautiful story ❤️</p>
+
+        <div class="gift-navigation">
+
+            <button onclick="nextPage(5)">⬅ Back to Gifts</button>
+
+            <button onclick="nextPage(9)">Final Surprise ➡</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 9: FINAL -->
+
+    <section class="page" id="page9">
+
+        <div class="big-cake">🎂</div>
+
+        <h1>Happy Birthday</h1>
+
+        <h2 class="monika">Pardeep ❤️</h2>
+
+        <p>
+            You deserve all the happiness in this world.
+            Keep shining and keep smiling!
+        </p>
+
+        <h2>With Love, Monika 💙</h2>
+
+        <button onclick="celebrate()">
+            Celebrate 🎉
+        </button>
+
+        <button onclick="restartWebsite()">
+            Replay ❤️
+        </button>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
